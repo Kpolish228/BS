@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium modern barbershop for precision cuts, beard grooming, and sharp style. Book your appointment online."
+    />
+    <title>Iron & Oak Barbershop | Precision Cuts. Sharp Style.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a href="#top" class="logo" aria-label="Iron and Oak home">Iron &amp; Oak</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#barbers" data-i18n="nav.barbers">Barbers</a>
+          <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+          <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ru">RU</button>
+            <button type="button" class="lang-btn" data-lang="hu">HU</button>
+          </div>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle light and dark mode">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
+          <a class="btn btn-gold btn-sm desktop-cta" href="#booking" data-i18n="cta.bookNow">Book Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Hero section">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg" role="img" aria-label="Modern premium barbershop interior"></div>
+
+        <div class="container hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Premium Men's Grooming</p>
+          <h1 data-i18n="hero.title">Precision Cuts. Sharp Style.</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Clean fades, sculpted beards, and premium grooming built for confidence.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="#booking" data-i18n="cta.bookNow">Book Now</a>
+            <a class="btn btn-ghost" href="#portfolio" data-i18n="cta.viewWork">View Work</a>
+          </div>
+          <div class="hero-trust">
+            <span data-i18n="hero.metric1">4.9 Google Rating</span>
+            <span data-i18n="hero.metric2">10K+ Clients</span>
+            <span data-i18n="hero.metric3">Since 2014</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+            <h2 data-i18n="services.title">Premium Grooming Menu</h2>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.classic.title">Classic Haircut</h3>
+              <p data-i18n="services.items.classic.desc">Precision cut tailored to your face shape and style goals.</p>
+              <span class="price">$35</span>
+            </article>
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.beard.title">Beard Trim</h3>
+              <p data-i18n="services.items.beard.desc">Detailed shaping, line-up, and conditioning for a sharp finish.</p>
+              <span class="price">$22</span>
+            </article>
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.full.title">Full Grooming</h3>
+              <p data-i18n="services.items.full.desc">Haircut, beard treatment, hot towel, and styling in one session.</p>
+              <span class="price">$55</span>
+            </article>
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.fade.title">Skin Fade</h3>
+              <p data-i18n="services.items.fade.desc">Clean transition fade with expert detailing and texture work.</p>
+              <span class="price">$40</span>
+            </article>
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.shave.title">Razor Shave</h3>
+              <p data-i18n="services.items.shave.desc">Traditional hot towel shave with soothing post-shave care.</p>
+              <span class="price">$30</span>
+            </article>
+            <article class="service-card reveal slide-up">
+              <h3 data-i18n="services.items.vip.title">VIP Package</h3>
+              <p data-i18n="services.items.vip.desc">Luxury grooming experience with extra styling and consultation.</p>
+              <span class="price">$85</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="barbers" class="section barbers">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="barbers.eyebrow">Barbers</p>
+            <h2 data-i18n="barbers.title">Craftsmen of the Chair</h2>
+          </div>
+
+          <div class="barbers-grid">
+            <article class="barber-card reveal">
+              <!-- Free stock image source: Pexels license -->
+              <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Barber Marcus" loading="lazy" width="560" height="700" />
+              <div class="barber-meta">
+                <h3>Marcus Cole</h3>
+                <p data-i18n="barbers.spec1">Specialty: Skin fades & texture</p>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Barber Damien" loading="lazy" width="560" height="700" />
+              <div class="barber-meta">
+                <h3>Damien Ross</h3>
+                <p data-i18n="barbers.spec2">Specialty: Beard sculpting</p>
+              </div>
+            </article>
+            <article class="barber-card reveal">
+              <img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Barber Victor" loading="lazy" width="560" height="700" />
+              <div class="barber-meta">
+                <h3>Victor Hale</h3>
+                <p data-i18n="barbers.spec3">Specialty: Classic executive cuts</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section portfolio">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="portfolio.eyebrow">Portfolio</p>
+            <h2 data-i18n="portfolio.title">Recent Work</h2>
+          </div>
+
+          <div class="gallery">
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/1319461/pexels-photo-1319461.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/1319461/pexels-photo-1319461.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Textured fade haircut" loading="lazy" width="640" height="640" />
+            </button>
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/769731/pexels-photo-769731.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/769731/pexels-photo-769731.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Modern pompadour style" loading="lazy" width="640" height="640" />
+            </button>
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sharp beard line-up" loading="lazy" width="640" height="640" />
+            </button>
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/2061820/pexels-photo-2061820.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/2061820/pexels-photo-2061820.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Classic side part style" loading="lazy" width="640" height="640" />
+            </button>
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/1570807/pexels-photo-1570807.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/1570807/pexels-photo-1570807.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Low fade with beard styling" loading="lazy" width="640" height="640" />
+            </button>
+            <button class="gallery-item reveal" type="button" data-full="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg?auto=compress&cs=tinysrgb&w=1400">
+              <img src="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Crisp textured crop with razor fade" loading="lazy" width="640" height="640" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="reviews.eyebrow">Reviews</p>
+            <h2 data-i18n="reviews.title">Google Reviews</h2>
+            <p class="reviews-note" data-i18n="reviews.note">
+              Live Google reviews load automatically if API key is set in script.js.
+            </p>
+          </div>
+
+          <div class="reviews-grid" id="reviews-list"></div>
+
+          <!-- Google Reviews Integration:
+               1) Add your API key to GOOGLE_REVIEWS_API_KEY in script.js.
+               2) Keep key restricted by domain in Google Cloud Console.
+               3) For stricter security, proxy this request through a Netlify Function. -->
+        </div>
+      </section>
+
+      <section id="booking" class="section booking">
+        <div class="container booking-grid">
+          <div class="booking-copy reveal">
+            <p class="eyebrow" data-i18n="booking.eyebrow">Booking</p>
+            <h2 data-i18n="booking.title">Reserve Your Chair</h2>
+            <p data-i18n="booking.subtitle">
+              Lock in your preferred slot in under a minute. Walk-ins welcome, appointments prioritized.
+            </p>
+            <div class="booking-perks">
+              <span data-i18n="booking.perk1">Instant confirmation flow</span>
+              <span data-i18n="booking.perk2">Priority for booked clients</span>
+              <span data-i18n="booking.perk3">Flexible service selection</span>
+            </div>
+          </div>
+
+          <form
+            class="booking-form reveal"
+            name="booking"
+            method="POST"
+            data-netlify="true"
+            data-netlify-honeypot="bot-field"
+            novalidate
+          >
+            <input type="hidden" name="form-name" value="booking" />
+            <p class="hidden-field">
+              <label>
+                Do not fill this out if you are human: <input name="bot-field" />
+              </label>
+            </p>
+
+            <div class="form-grid">
+              <label>
+                <span data-i18n="form.name">Name *</span>
+                <input type="text" name="name" id="name" required autocomplete="name" />
+              </label>
+
+              <label>
+                <span data-i18n="form.phone">Phone *</span>
+                <input
+                  type="tel"
+                  name="phone"
+                  id="phone"
+                  required
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="(555) 123-4567"
+                  data-i18n-placeholder="form.phonePlaceholder"
+                />
+              </label>
+
+              <label class="modern-check quick-booking">
+                <span data-i18n="form.quickBooking">Just contact me to arrange all details for me</span>
+                <input type="checkbox" name="quick-booking" id="quick-booking" />
+                <span class="check-ui" aria-hidden="true"></span>
+              </label>
+
+              <div class="details-block" id="details-block">
+                <p class="details-title" data-i18n="form.detailsTitle">Detailed preferences</p>
+
+                <label>
+                  <span data-i18n="form.service">Service</span>
+                  <select name="service" id="service">
+                    <option value="No preference" data-i18n="form.noPreference">No preference</option>
+                    <option value="Classic Haircut" data-i18n="services.items.classic.title">Classic Haircut</option>
+                    <option value="Beard Trim" data-i18n="services.items.beard.title">Beard Trim</option>
+                    <option value="Full Grooming" data-i18n="services.items.full.title">Full Grooming</option>
+                    <option value="Skin Fade" data-i18n="services.items.fade.title">Skin Fade</option>
+                    <option value="Razor Shave" data-i18n="services.items.shave.title">Razor Shave</option>
+                    <option value="VIP Package" data-i18n="services.items.vip.title">VIP Package</option>
+                  </select>
+                </label>
+
+                <label>
+                  <span data-i18n="form.barber">Preferred barber</span>
+                  <select name="barber" id="barber">
+                    <option value="No preference" data-i18n="form.noPreference">No preference</option>
+                    <option value="Marcus Cole">Marcus Cole</option>
+                    <option value="Damien Ross">Damien Ross</option>
+                    <option value="Victor Hale">Victor Hale</option>
+                  </select>
+                </label>
+
+              </div>
+            </div>
+
+            <label class="details-message" id="details-message">
+              <span data-i18n="form.message">Message (optional)</span>
+              <textarea
+                name="message"
+                id="message"
+                rows="4"
+                placeholder="Any style notes or special request?"
+                data-i18n-placeholder="form.messagePlaceholder"
+              ></textarea>
+            </label>
+
+            <label class="modern-check consent">
+              <span data-i18n="form.consent">I agree to be contacted regarding this booking.</span>
+              <input type="checkbox" name="consent" id="consent" required />
+              <span class="check-ui" aria-hidden="true"></span>
+            </label>
+
+            <button type="submit" class="btn btn-gold form-submit" id="submit-btn" disabled>
+              <span class="btn-label" data-i18n="form.submit">Confirm Booking</span>
+              <span class="btn-loading" aria-hidden="true" data-i18n="form.sending">Sending...</span>
+            </button>
+
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 data-i18n="contact.title">Visit the Shop</h2>
+            <p><strong data-i18n="contact.addressLabel">Address:</strong> 214 Mercer St, New York, NY</p>
+            <p><strong data-i18n="contact.hoursLabel">Hours:</strong> Mon-Sat 10:00 - 20:00, Sun 11:00 - 17:00</p>
+            <p>
+              <strong data-i18n="contact.phoneLabel">Phone:</strong>
+              <a href="tel:+12125551234">+1 (212) 555-1234</a>
+            </p>
+          </div>
+          <div class="map-wrap reveal">
+            <iframe
+              title="Barbershop location map"
+              src="https://www.google.com/maps?q=214+Mercer+St,+New+York,+NY&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Iron &amp; Oak Barbershop. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <div class="socials" aria-label="Social links">
+          <a href="https://www.instagram.com/barbershopconnect/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5zm8.88 1.87a1.13 1.13 0 1 1 0 2.26 1.13 1.13 0 0 1 0-2.26zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/barbercommunity" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.6-1.6h1.7V4.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.4V11H8v3h2.7v8h2.8z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@barbershopconnect" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h2.5a4.6 4.6 0 0 0 3.6 3.6V9a7.1 7.1 0 0 1-3.6-1v7.1a6.1 6.1 0 1 1-5.2-6v2.6a3.5 3.5 0 1 0 2.7 3.4V3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/results?search_query=barbershop" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 7.2a2.9 2.9 0 0 0-2-2C18 4.7 12 4.7 12 4.7s-6 0-7.8.5a2.9 2.9 0 0 0-2 2A31 31 0 0 0 1.7 12a31 31 0 0 0 .5 4.8 2.9 2.9 0 0 0 2 2c1.8.5 7.8.5 7.8.5s6 0 7.8-.5a2.9 2.9 0 0 0 2-2 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#booking" class="mobile-book-cta" aria-label="Book now" data-i18n="cta.bookNow">Book Now</a>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Portfolio image preview">
+      <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+      <img src="" alt="Expanded portfolio work" id="lightbox-image" />
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
